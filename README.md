@@ -1,6 +1,3 @@
-# costella
-privacy policy
-
 Costella Privacy Policy
 Last updated: 12/17/2026
 
@@ -52,4 +49,4 @@ CHANGES
 If this policy changes, we'll update the date at the top and describe the change in the app's update notes.
 
 CONTACT
-Questions: [email address]
+Questions: neglect.20-babbler@icloud.com
